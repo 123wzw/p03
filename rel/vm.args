@@ -1,0 +1,14 @@
++sbwt none
++swt low
++sbwtdcpu none
++sbwtdio none
++sbt db
++sub true
++P 1048576
++Q 65536
++K true
++A 100
++M true
++e 256000
+-env ERL_MAX_PORTS 65536
+-env ERL_FULLSWEEP_AFTER 20
